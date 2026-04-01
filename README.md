@@ -12,5 +12,8 @@ Geometric-Arithmetic (GA) Index,
 Other related indices.
 
 The implementation is efficient, vectorized using NumPy, and suitable for research applications in chemical graph theory and mathematical chemistry.
+## 📂 Source Code
 
+The complete implementation can be found here:  
+[Computation of Topological Indices](./code/computation_topological_indices.py)
 This code is part of a research study focused on the computation and analysis of topological indices for molecular structures.

@@ -15,5 +15,5 @@ The implementation is efficient, vectorized using NumPy, and suitable for resear
 ## 📂 Source Code
 
 The complete implementation can be found here:  
-[Computation of Topological Indices](./code/computation_topological_indices.py)
+Compuation of Topological Indices.py
 This code is part of a research study focused on the computation and analysis of topological indices for molecular structures.

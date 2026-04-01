@@ -15,5 +15,5 @@ The implementation is efficient, vectorized using NumPy, and suitable for resear
 ## 📂 Source Code
 
 The complete implementation can be found here:  
-[Computation of Topological Indices](./code/computation_topological_indices.py)
+[[Computation of Topological Indices](./code/computation_topological_indices.py)](https://github.com/anasrazaaa123-sudo/Computation-of-Topological-Indices-using-Edge-Partition-Method/blob/b1c2644da35e5c84d7f7de4b57e89a16c0b9fc42/Compuation%20of%20Topological%20Indices.py)
 This code is part of a research study focused on the computation and analysis of topological indices for molecular structures.

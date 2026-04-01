@@ -2,14 +2,15 @@ This project presents a Python-based computational framework for calculating var
 
 The algorithm utilizes predefined edge partitions represented by arrays and computes multiple well-known topological descriptors such as:
 
-First Zagreb Index
-Second Zagreb Index
-Hyper-Zagreb Index
-Randić Index
-Harmonic Index
-Atom-Bond Connectivity (ABC) Index
-Geometric-Arithmetic (GA) Index
-Other related indices
+First Zagreb Index,
+Second Zagreb Index,
+Hyper-Zagreb Index,
+Randić Index,
+Harmonic Index,
+Atom-Bond Connectivity (ABC) Index,
+Geometric-Arithmetic (GA) Index,
+Other related indices.
 
 The implementation is efficient, vectorized using NumPy, and suitable for research applications in chemical graph theory and mathematical chemistry.
+
 This code is part of a research study focused on the computation and analysis of topological indices for molecular structures.
